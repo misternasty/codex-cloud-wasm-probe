@@ -1,0 +1,17 @@
+{
+  "name": "codex-cloud-wasm-demo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build:wasm": "node scripts/build-wasm.mjs",
+    "dev": "npm run build:wasm && vite --host 127.0.0.1",
+    "typecheck": "npm run build:wasm && tsc --noEmit",
+    "build": "npm run build:wasm && tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "vite": "^7.0.0",
+    "typescript": "^5.8.0"
+  },
+  "devDependencies": {}
+}

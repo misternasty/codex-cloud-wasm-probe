@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web-demo/package-lock.json
+
+      - name: Rust tests
+        run: cargo test -p codex-cloud-protocol
+
+      - name: WASM target builds
+        run: |
+          cargo build -p codex-cloud-protocol --target wasm32-unknown-unknown
+          cargo build -p codex-cloud-wasm --target wasm32-unknown-unknown
+
+      - name: Install wasm-pack
+        run: cargo install wasm-pack --version 0.15.0 --locked
+
+      - name: wasm-pack build
+        run: wasm-pack build crates/codex-cloud-wasm --target web
+
+      - name: Web build
+        working-directory: web-demo
+        run: |
+          npm ci
+          npm run build
+

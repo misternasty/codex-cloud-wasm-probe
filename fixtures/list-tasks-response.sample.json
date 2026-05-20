@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "id": "task_123",
+      "title": "Refactor cloud task client",
+      "has_generated_title": false,
+      "updated_at": 1766060000.0,
+      "created_at": 1766056400.0,
+      "task_status_display": {
+        "state": "ready",
+        "environment_label": "Demo env",
+        "latest_turn_status_display": {
+          "turn_status": "completed",
+          "sibling_turn_ids": ["turn_b"],
+          "diff_stats": {
+            "files_modified": 2,
+            "lines_added": 18,
+            "lines_removed": 5
+          }
+        }
+      },
+      "archived": false,
+      "has_unread_turn": true,
+      "pull_requests": []
+    },
+    {
+      "id": "task_456",
+      "title": "Investigate browser auth constraints",
+      "updated_at": 1766061000.0,
+      "created_at": 1766057000.0,
+      "task_status_display": {
+        "state": "pending",
+        "environment_label": "Research env",
+        "latest_turn_status_display": {
+          "turn_status": "in_progress",
+          "sibling_turn_ids": []
+        }
+      },
+      "archived": false,
+      "has_unread_turn": false,
+      "pull_requests": [
+        {
+          "url": "https://example.invalid/pr/1"
+        }
+      ]
+    }
+  ],
+  "cursor": "cursor_next"
+}
+

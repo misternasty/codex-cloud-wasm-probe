@@ -1,0 +1,23 @@
+{
+  "new_task": {
+    "environment_id": "env_demo",
+    "branch": "main",
+    "run_environment_in_qa_mode": false
+  },
+  "input_items": [
+    {
+      "type": "message",
+      "role": "user",
+      "content": [
+        {
+          "content_type": "text",
+          "text": "Refactor the small task client into a portable protocol layer."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "best_of_n": 2
+  }
+}
+

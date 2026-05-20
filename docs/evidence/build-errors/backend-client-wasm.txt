@@ -1,0 +1,1188 @@
+# backend-client wasm32-unknown-unknown probe
+date: 2026-05-18T03:49:56Z
+upstream: /tmp/openai-codex-probe
+upstream_commit: 64ead6a83a6ed348229bc98a9b5d8b0c550d8305
+command: cargo build -p codex-backend-client --target wasm32-unknown-unknown
+
+info: syncing channel updates for '1.93.0-aarch64-unknown-linux-gnu'
+info: latest update on 2026-01-22, rust version 1.93.0 (254b59607 2026-01-19)
+info: downloading component 'cargo'
+info: downloading component 'clippy'
+info: downloading component 'rust-src'
+info: downloading component 'rust-std'
+info: downloading component 'rustc'
+info: downloading component 'rustfmt'
+info: installing component 'cargo'
+info: installing component 'clippy'
+info: installing component 'rust-src'
+info: installing component 'rust-std'
+info: installing component 'rustc'
+info: installing component 'rustfmt'
+info: downloading component 'rust-std' for 'wasm32-unknown-unknown'
+info: installing component 'rust-std' for 'wasm32-unknown-unknown'
+    Updating git repository `https://github.com/openai-oss-forks/tungstenite-rs`
+    Updating git repository `https://github.com/nornagon/crossterm`
+    Updating git repository `https://github.com/nornagon/ratatui`
+    Updating git repository `https://github.com/openai-oss-forks/tokio-tungstenite`
+    Updating crates.io index
+    Updating git repository `https://github.com/dzbarsky/rules_rust`
+    Updating git repository `https://github.com/helix-editor/nucleo.git`
+    Updating git repository `https://github.com/juberti-oai/rust-sdks.git`
+    Updating git submodule `https://github.com/livekit/protocol`
+    Updating git submodule `https://chromium.googlesource.com/libyuv/libyuv`
+ Downloading crates ...
+  Downloaded ascii-canvas v3.0.0
+  Downloaded aws-credential-types v1.2.11
+  Downloaded colorchoice v1.0.4
+  Downloaded cookie v0.18.1
+  Downloaded crossbeam-utils v0.8.21
+  Downloaded cfg_aliases v0.2.1
+  Downloaded actix-codec v0.5.2
+  Downloaded gix-actor v0.40.0
+  Downloaded gix-command v0.8.0
+  Downloaded fnv v1.0.7
+  Downloaded futures-task v0.3.31
+  Downloaded fixedbitset v0.4.2
+  Downloaded darling_macro v0.21.3
+  Downloaded foreign-types v0.3.2
+  Downloaded endian-type v0.1.2
+  Downloaded fxhash v0.2.1
+  Downloaded dirs v6.0.0
+  Downloaded foreign-types-shared v0.1.1
+  Downloaded dns-lookup v3.0.1
+  Downloaded gix-bitmap v0.3.0
+  Downloaded gethostname v1.1.0
+  Downloaded gix-chunk v0.7.0
+  Downloaded eventsource-stream v0.2.3
+  Downloaded dyn-clone v1.0.20
+  Downloaded futures-macro v0.3.31
+  Downloaded futures-core v0.3.31
+  Downloaded gix-glob v0.24.0
+  Downloaded futures-executor v0.3.31
+  Downloaded futures-channel v0.3.31
+  Downloaded filetime v0.2.27
+  Downloaded gix-ignore v0.19.1
+  Downloaded gix-hash v0.23.0
+  Downloaded gix-fs v0.19.2
+  Downloaded erased-serde v0.3.31
+  Downloaded futures-lite v2.6.1
+  Downloaded findshlibs v0.10.2
+  Downloaded gix-validate v0.11.0
+  Downloaded gix-trace v0.1.18
+  Downloaded hash32 v0.3.1
+  Downloaded derive_more v1.0.0
+  Downloaded httpdate v1.0.3
+  Downloaded icu_decimal_data v2.1.1
+  Downloaded idna_adapter v1.2.1
+  Downloaded ident_case v1.0.1
+  Downloaded hyper-tls v0.6.0
+  Downloaded hyper-timeout v0.5.2
+  Downloaded crossbeam-channel v0.5.15
+  Downloaded http-body-util v0.1.3
+  Downloaded is-terminal v0.4.17
+  Downloaded gix-object v0.58.0
+  Downloaded itoa v1.0.17
+  Downloaded derive_more-impl v2.1.1
+  Downloaded ipnet v2.11.0
+  Downloaded icu_locale v2.1.1
+  Downloaded gix-transport v0.55.1
+  Downloaded jiff-tzdb-platform v0.1.3
+  Downloaded icu_provider v2.1.1
+  Downloaded icu_locale_core v2.1.1
+  Downloaded openssl-probe v0.1.6
+  Downloaded logos v0.12.1
+  Downloaded nu-ansi-term v0.50.3
+  Downloaded parking v2.2.1
+  Downloaded mime_guess v2.0.5
+  Downloaded pin-utils v0.1.0
+  Downloaded keyring v3.6.3
+  Downloaded potential_utf v0.1.4
+  Downloaded paste v1.0.15
+  Downloaded psl-types v2.0.11
+  Downloaded gix-pack v0.68.0
+  Downloaded ppv-lite86 v0.2.21
+  Downloaded prost-derive v0.14.3
+  Downloaded icu_locale_data v2.1.2
+  Downloaded rand_chacha v0.3.1
+  Downloaded pin-project v1.1.10
+  Downloaded rustc-hash v2.1.1
+  Downloaded sentry-panic v0.46.1
+  Downloaded rama-http-backend v0.3.0-alpha.4
+  Downloaded sentry-debug-images v0.46.1
+  Downloaded rustls-pki-types v1.14.0
+  Downloaded serde_repr v0.1.20
+  Downloaded publicsuffix v2.3.0
+  Downloaded nom v8.0.0
+  Downloaded signature v2.2.0
+  Downloaded sha2 v0.10.9
+  Downloaded spki v0.7.3
+  Downloaded smol_str v0.3.5
+  Downloaded sys-locale v0.3.2
+  Downloaded tagptr v0.2.0
+  Downloaded spin v0.9.8
+  Downloaded sharded-slab v0.1.7
+  Downloaded tokio-test v0.4.5
+  Downloaded tree-sitter-language v0.1.7
+  Downloaded rustyline v14.0.0
+  Downloaded tonic-prost v0.14.3
+  Downloaded strsim v0.10.0
+  Downloaded try-lock v0.2.5
+  Downloaded tokio-native-tls v0.3.1
+  Downloaded tokio-macros v2.6.0
+  Downloaded tokio-graceful v0.2.2
+  Downloaded tracing-log v0.2.0
+  Downloaded untrusted v0.7.1
+  Downloaded wasm-bindgen-shared v0.2.108
+  Downloaded moka v0.12.13
+  Downloaded xdg-home v1.3.0
+  Downloaded web-time v1.1.0
+  Downloaded writeable v0.6.2
+  Downloaded urlencoding v2.1.3
+  Downloaded wasm-streams v0.4.2
+  Downloaded zvariant_derive v4.2.0
+  Downloaded openssl v0.10.75
+  Downloaded zvariant_utils v2.1.0
+  Downloaded toml_writer v1.0.6+spec-1.1.0
+  Downloaded rama-http-core v0.3.0-alpha.4
+  Downloaded zerofrom v0.1.6
+  Downloaded zerotrie v0.2.3
+  Downloaded zvariant v4.2.0
+  Downloaded xmlparser v0.13.6
+  Downloaded zerovec v0.11.5
+  Downloaded winnow v0.7.14
+  Downloaded zbus v4.4.0
+  Downloaded ureq-proto v0.5.3
+  Downloaded webpki-roots v1.0.5
+  Downloaded zlib-rs v0.6.3
+  Downloaded syn v2.0.114
+  Downloaded x509-parser v0.18.1
+  Downloaded unicode-width v0.1.14
+  Downloaded unicode-normalization v0.1.25
+  Downloaded ureq v3.1.4
+  Downloaded serde_with v3.17.0
+  Downloaded tree-sitter-bash v0.25.1
+  Downloaded tracing v0.1.44
+  Downloaded proptest v1.9.0
+  Downloaded radix_trie v0.3.0
+  Downloaded starlark_syntax v0.13.0
+  Downloaded starlark v0.13.0
+  Downloaded zerocopy v0.8.37
+  Downloaded jiff v0.2.23
+  Downloaded petgraph v0.6.5
+  Downloaded csv v1.4.0
+  Downloaded hickory-proto v0.25.2
+  Downloaded bstr v1.12.1
+  Downloaded radix_trie v0.2.1
+  Downloaded actix-web v4.12.1
+  Downloaded web-sys v0.3.85
+  Downloaded psl v2.1.184
+  Downloaded chrono v0.4.43
+  Downloaded sha1-checked v0.10.0
+  Downloaded pxfm v0.1.27
+  Downloaded quick-xml v0.38.4
+  Downloaded aws-lc-rs v1.16.2
+  Downloaded moxcms v0.7.11
+  Downloaded tokio v1.49.0
+  Downloaded regex-automata v0.4.13
+  Downloaded gix-merge v0.14.0
+  Downloaded tower-http v0.6.8
+  Downloaded actix-http v3.11.2
+  Downloaded itertools v0.14.0
+  Downloaded aws-sdk-sts v1.95.0
+  Downloaded hyper v1.8.1
+  Downloaded clap_builder v4.5.58
+  Downloaded encoding_rs v0.8.35
+  Downloaded libc v0.2.182
+  Downloaded aws-config v1.8.12
+  Downloaded itertools v0.13.0
+  Downloaded libz-sys v1.1.23
+  Downloaded vcpkg v0.2.15
+  Downloaded unicode-ident v1.0.22
+  Downloaded typenum v1.19.0
+  Downloaded rustls v0.23.36
+  Downloaded regex-lite v0.1.8
+  Downloaded prodash v31.0.0
+  Downloaded png v0.18.0
+  Downloaded yasna v0.5.2
+  Downloaded regex-syntax v0.8.8
+  Downloaded opentelemetry v0.31.0
+  Downloaded tracing-subscriber v0.3.22
+  Downloaded libdbus-sys v0.2.7
+  Downloaded syn v1.0.109
+  Downloaded similar v2.7.0
+  Downloaded quinn v0.11.9
+  Downloaded openssl-sys v0.9.111
+  Downloaded aws-sdk-ssooidc v1.93.0
+  Downloaded weezl v0.1.12
+  Downloaded webpki-root-certs v1.0.5
+  Downloaded wasm-bindgen v0.2.108
+  Downloaded tree-sitter v0.25.10
+  Downloaded regex-syntax v0.6.29
+  Downloaded rama-core v0.3.0-alpha.4
+  Downloaded http v0.2.12
+  Downloaded aws-smithy-runtime v1.9.5
+  Downloaded zune-jpeg v0.5.12
+  Downloaded tracing-opentelemetry v0.32.1
+  Downloaded tokio-util v0.7.18
+  Downloaded starlark_map v0.13.0
+  Downloaded ryu v1.0.22
+  Downloaded rama-http v0.3.0-alpha.4
+  Downloaded jiff-static v0.2.23
+  Downloaded unicode-segmentation v1.12.0
+  Downloaded quinn-proto v0.11.14
+  Downloaded nix v0.30.1
+  Downloaded aho-corasick v1.1.4
+  Downloaded zbus_names v3.0.0
+  Downloaded wasm-bindgen-futures v0.4.58
+  Downloaded vsimd v0.8.0
+  Downloaded unicase v2.9.0
+  Downloaded tower v0.5.3
+  Downloaded tonic v0.14.3
+  Downloaded serde_with_macros v3.17.0
+  Downloaded rmcp v0.15.0
+  Downloaded language-tags v0.3.2
+  Downloaded nix v0.29.0
+  Downloaded nix v0.28.0
+  Downloaded thiserror v1.0.69
+  Downloaded termcolor v1.4.1
+  Downloaded hickory-resolver v0.25.2
+  Downloaded cc v1.2.55
+  Downloaded aws-smithy-http-client v1.1.12
+  Downloaded zune-core v0.5.1
+  Downloaded zmij v1.0.19
+  Downloaded zerovec-derive v0.11.2
+  Downloaded zbus_macros v4.4.0
+  Downloaded yoke v0.8.1
+  Downloaded webbrowser v1.0.6
+  Downloaded wasm-bindgen-macro-support v0.2.108
+  Downloaded textwrap v0.11.0
+  Downloaded string_cache v0.8.9
+  Downloaded streaming-iterator v0.1.9
+  Downloaded static_assertions v1.1.0
+  Downloaded polling v3.11.0
+  Downloaded gix-index v0.49.0
+  Downloaded gix-config v0.54.0
+  Downloaded zerofrom-derive v0.1.6
+  Downloaded yoke-derive v0.8.1
+  Downloaded uuid v1.20.0
+  Downloaded utf-8 v0.7.6
+  Downloaded unarray v0.1.4
+  Downloaded want v0.3.1
+  Downloaded uname v0.1.1
+  Downloaded unicode-bom v2.0.3
+  Downloaded simple_asn1 v0.6.4
+  Downloaded opentelemetry-otlp v0.31.0
+  Downloaded wildcard v0.3.0
+  Downloaded which v8.0.0
+  Downloaded ts-rs-macros v11.1.0
+  Downloaded tracing-core v0.1.36
+  Downloaded toml_edit v0.24.0+spec-1.1.0
+  Downloaded toml_edit v0.23.10+spec-1.0.0
+  Downloaded quinn-udp v0.5.14
+  Downloaded bumpalo v3.19.1
+  Downloaded unicode-xid v0.2.6
+  Downloaded ts-rs v11.1.0
+  Downloaded toml v0.9.11+spec-1.1.0
+  Downloaded tiny_http v0.12.0
+  Downloaded opentelemetry_sdk v0.31.0
+  Downloaded borsh v1.6.0
+  Downloaded aws-sdk-sso v1.91.0
+  Downloaded asn1-rs v0.7.1
+  Downloaded wildmatch v2.6.1
+  Downloaded wasm-bindgen-macro v0.2.108
+  Downloaded tracing-attributes v0.1.31
+  Downloaded tower-service v0.3.3
+  Downloaded tower-layer v0.3.3
+  Downloaded toml_parser v1.0.6+spec-1.1.0
+  Downloaded tokio-stream v0.1.18
+  Downloaded tokio-rustls v0.26.4
+  Downloaded tinyvec v1.10.0
+  Downloaded serde_path_to_error v0.1.20
+  Downloaded serde_derive_internals v0.29.1
+  Downloaded seccompiler v0.5.0
+  Downloaded rama-net v0.3.0-alpha.4
+  Downloaded aws-smithy-runtime-api v1.12.0
+  Downloaded aws-sigv4 v1.3.7
+  Downloaded universal-hash v0.5.1
+  Downloaded serde_html_form v0.3.2
+  Downloaded semver v1.0.27
+  Downloaded reqwest v0.12.28
+  Downloaded regex v1.12.3
+  Downloaded pkg-config v0.3.32
+  Downloaded tinystr v0.8.2
+  Downloaded portable-atomic v1.13.1
+  Downloaded image v0.25.9
+  Downloaded siphasher v1.0.2
+  Downloaded lalrpop v0.19.12
+  Downloaded socket2 v0.5.10
+  Downloaded rama-http-headers v0.3.0-alpha.4
+  Downloaded rama-dns v0.3.0-alpha.4
+  Downloaded quote v1.0.44
+  Downloaded curve25519-dalek v4.1.3
+  Downloaded arc-swap v1.9.0
+  Downloaded tinyvec_macros v0.1.1
+  Downloaded tiny-keccak v2.0.2
+  Downloaded time-macros v0.2.27
+  Downloaded thread_local v1.1.9
+  Downloaded thiserror-impl v1.0.69
+  Downloaded term v0.7.0
+  Downloaded strum_macros v0.28.0
+  Downloaded starlark_derive v0.13.0
+  Downloaded socket2 v0.6.2
+  Downloaded serde_urlencoded v0.7.1
+  Downloaded schemars v1.2.1
+  Downloaded num-rational v0.4.2
+  Downloaded landlock v0.4.4
+  Downloaded sentry-types v0.46.1
+  Downloaded schemars v0.9.0
+  Downloaded rand v0.9.3
+  Downloaded bytes v1.11.1
+  Downloaded aws-runtime v1.5.17
+  Downloaded aws-sdk-signin v1.2.0
+  Downloaded sync_wrapper v1.0.2
+  Downloaded strum v0.27.2
+  Downloaded gix v0.81.0
+  Downloaded const_format v0.2.35
+  Downloaded simd-adler32 v0.3.8
+  Downloaded signal-hook-registry v1.4.8
+  Downloaded sentry-core v0.46.1
+  Downloaded sentry v0.46.1
+  Downloaded schemars v0.8.22
+  Downloaded schemafy v0.5.2
+  Downloaded salsa20 v0.10.2
+  Downloaded rama-socks5 v0.3.0-alpha.4
+  Downloaded primeorder v0.13.6
+  Downloaded os_info v3.14.0
+  Downloaded ordered-stream v0.2.0
+  Downloaded rand v0.8.5
+  Downloaded pem v3.0.6
+  Downloaded opentelemetry-appender-tracing v0.31.1
+  Downloaded gix-odb v0.78.0
+  Downloaded gix-filter v0.28.0
+  Downloaded serde_spanned v1.0.4
+  Downloaded sentry-tracing v0.46.1
+  Downloaded secret-service v4.0.0
+  Downloaded rusticata-macros v4.1.0
+  Downloaded rustc_version v0.4.1
+  Downloaded rcgen v0.14.7
+  Downloaded pem-rfc7468 v0.7.0
+  Downloaded opentelemetry-http v0.31.0
+  Downloaded openssl-probe v0.2.1
+  Downloaded gix-diff v0.61.0
+  Downloaded aws-smithy-types v1.4.7
+  Downloaded imara-diff v0.1.8
+  Downloaded icu_properties_data v2.1.2
+  Downloaded sentry-actix v0.46.1
+  Downloaded sec1 v0.7.3
+  Downloaded schemars_derive v1.2.1
+  Downloaded schemars_derive v0.8.22
+  Downloaded schemafy_lib v0.5.2
+  Downloaded rama-utils v0.3.0-alpha.4
+  Downloaded oid-registry v0.8.1
+  Downloaded num-complex v0.4.6
+  Downloaded linux-keyutils v0.2.4
+  Downloaded sentry-contexts v0.46.1
+  Downloaded nom v7.1.3
+  Downloaded multimap v0.10.1
+  Downloaded sentry-backtrace v0.46.1
+  Downloaded schemafy_core v0.5.2
+  Downloaded rustls-native-certs v0.8.3
+  Downloaded rmcp-macros v0.15.0
+  Downloaded resolv-conf v0.7.6
+  Downloaded rand_core v0.9.5
+  Downloaded rand_core v0.6.4
+  Downloaded rand_chacha v0.9.0
+  Downloaded rama-udp v0.3.0-alpha.4
+  Downloaded rama-macros v0.3.0-alpha.4
+  Downloaded prost v0.14.3
+  Downloaded opentelemetry-semantic-conventions v0.31.0
+  Downloaded num-bigint v0.4.6
+  Downloaded mio v1.1.1
+  Downloaded memchr v2.7.6
+  Downloaded iri-string v0.7.10
+  Downloaded imara-diff v0.2.0
+  Downloaded hkdf v0.12.4
+  Downloaded clap v4.5.58
+  Downloaded async-io v2.6.0
+  Downloaded anyhow v1.0.101
+  Downloaded rfc6979 v0.4.0
+  Downloaded ref-cast-impl v1.0.25
+  Downloaded ref-cast v1.0.25
+  Downloaded rand_xorshift v0.4.0
+  Downloaded rama-unix v0.3.0-alpha.4
+  Downloaded rama-tls-rustls v0.3.0-alpha.4
+  Downloaded rama-tcp v0.3.0-alpha.4
+  Downloaded quick-error v2.0.1
+  Downloaded proc-macro-crate v3.4.0
+  Downloaded precomputed-hash v0.1.1
+  Downloaded kstring v2.0.2
+  Downloaded const-oid v0.9.6
+  Downloaded bitflags v2.10.0
+  Downloaded hashbrown v0.16.1
+  Downloaded h2 v0.4.13
+  Downloaded rama-error v0.3.0-alpha.4
+  Downloaded pastey v0.2.1
+  Downloaded option-ext v0.2.0
+  Downloaded opentelemetry-proto v0.31.0
+  Downloaded minimal-lexical v0.2.1
+  Downloaded gix-features v0.46.2
+  Downloaded lsp-types v0.94.1
+  Downloaded itertools v0.10.5
+  Downloaded hashbrown v0.15.5
+  Downloaded hashbrown v0.14.5
+  Downloaded chardetng v0.1.17
+  Downloaded allocator-api2 v0.2.21
+  Downloaded ahash v0.8.12
+  Downloaded p256 v0.13.2
+  Downloaded lazy_static v1.5.0
+  Downloaded bytemuck v1.25.0
+  Downloaded ascii v1.1.0
+  Downloaded poly1305 v0.8.0
+  Downloaded pkcs8 v0.10.2
+  Downloaded piper v0.2.4
+  Downloaded pin-project-lite v0.2.16
+  Downloaded pin-project-internal v1.1.10
+  Downloaded once_cell v1.21.3
+  Downloaded lalrpop-util v0.19.12
+  Downloaded indexmap v2.13.0
+  Downloaded matchit v0.9.1
+  Downloaded hyper-util v0.1.20
+  Downloaded futures-util v0.3.31
+  Downloaded num-integer v0.1.46
+  Downloaded memmap2 v0.9.10
+  Downloaded lru v0.16.3
+  Downloaded litrs v1.0.0
+  Downloaded litemap v0.8.1
+  Downloaded http v1.4.0
+  Downloaded cookie_store v0.22.1
+  Downloaded const-hex v1.17.0
+  Downloaded phf_shared v0.11.3
+  Downloaded jiff-tzdb v0.1.6
+  Downloaded bitflags v1.3.2
+  Downloaded async-task v4.7.1
+  Downloaded maybe-async v0.2.10
+  Downloaded hashbrown v0.12.3
+  Downloaded outref v0.5.2
+  Downloaded native-tls v0.2.14
+  Downloaded logos-derive v0.12.1
+  Downloaded rama-http-types v0.3.0-alpha.4
+  Downloaded const_format_proc_macros v0.2.34
+  Downloaded actix-router v0.5.3
+  Downloaded image-webp v0.2.4
+  Downloaded icu_normalizer_data v2.1.1
+  Downloaded icu_normalizer v2.1.1
+  Downloaded icu_collections v2.1.1
+  Downloaded heapless v0.8.0
+  Downloaded openssl-macros v0.1.1
+  Downloaded opaque-debug v0.3.1
+  Downloaded num-iter v0.1.45
+  Downloaded num-conv v0.2.0
+  Downloaded num v0.4.3
+  Downloaded nonempty v0.12.0
+  Downloaded nibble_vec v0.1.0
+  Downloaded new_debug_unreachable v1.0.6
+  Downloaded mime v0.3.17
+  Downloaded memoffset v0.9.1
+  Downloaded memoffset v0.6.5
+  Downloaded md5 v0.8.0
+  Downloaded matchers v0.2.0
+  Downloaded maplit v1.0.2
+  Downloaded lru-slab v0.1.2
+  Downloaded local-waker v0.1.4
+  Downloaded jsonwebtoken v9.3.1
+  Downloaded js-sys v0.3.85
+  Downloaded indenter v0.3.4
+  Downloaded impl-more v0.1.9
+  Downloaded gix-url v0.35.2
+  Downloaded gix-discover v0.49.0
+  Downloaded gix-date v0.15.1
+  Downloaded gix-config-value v0.17.1
+  Downloaded cmake v0.1.57
+  Downloaded blake2 v0.10.6
+  Downloaded aws-types v1.3.11
+  Downloaded icu_properties v2.1.2
+  Downloaded gix-ref v0.61.0
+  Downloaded async-lock v3.4.2
+  Downloaded indexmap v1.9.3
+  Downloaded http-body v0.4.6
+  Downloaded convert_case v0.6.0
+  Downloaded clap_derive v4.5.55
+  Downloaded aws-smithy-runtime-api-macros v1.0.0
+  Downloaded actix-rt v2.11.0
+  Downloaded headers v0.4.1
+  Downloaded clru v0.6.3
+  Downloaded bytes-utils v0.1.4
+  Downloaded anstyle-parse v0.2.7
+  Downloaded der v0.7.10
+  Downloaded dbus v0.9.10
+  Downloaded inventory v0.3.21
+  Downloaded hyper-rustls v0.27.7
+  Downloaded httparse v1.10.1
+  Downloaded ed25519-dalek v2.2.0
+  Downloaded aws-smithy-xml v0.60.13
+  Downloaded async-fs v2.2.0
+  Downloaded actix-service v2.0.3
+  Downloaded gix-blame v0.11.0
+  Downloaded flate2 v1.1.8
+  Downloaded crypto-bigint v0.5.5
+  Downloaded async-trait v0.1.89
+  Downloaded async-channel v2.5.0
+  Downloaded anstream v0.6.21
+  Downloaded io-close v0.3.7
+  Downloaded icu_decimal v2.1.1
+  Downloaded concurrent-queue v2.5.0
+  Downloaded blocking v1.6.2
+  Downloaded aws-smithy-async v1.2.14
+  Downloaded anstyle v1.0.13
+  Downloaded annotate-snippets v0.9.2
+  Downloaded allocative v0.3.4
+  Downloaded headers-core v0.3.0
+  Downloaded gix-shallow v0.10.0
+  Downloaded gix-protocol v0.59.0
+  Downloaded derive_more v2.1.1
+  Downloaded gix-lock v21.0.2
+  Downloaded gix-worktree-state v0.28.0
+  Downloaded gix-status v0.28.0
+  Downloaded gix-path v0.11.2
+  Downloaded gix-negotiate v0.29.0
+  Downloaded gix-dir v0.23.0
+  Downloaded gix-archive v0.30.0
+  Downloaded gif v0.14.1
+  Downloaded flume v0.12.0
+  Downloaded derive_more-impl v1.0.0
+  Downloaded der-parser v10.0.0
+  Downloaded darling_core v0.23.0
+  Downloaded darling_core v0.21.3
+  Downloaded Inflector v0.11.4
+  Downloaded http-range-header v0.4.2
+  Downloaded http-body v1.0.1
+  Downloaded hostname v0.4.2
+  Downloaded home v0.5.12
+  Downloaded group v0.13.0
+  Downloaded globset v0.4.18
+  Downloaded gix-worktree-stream v0.30.0
+  Downloaded gix-worktree v0.50.0
+  Downloaded gix-utils v0.3.1
+  Downloaded gix-traverse v0.55.0
+  Downloaded gix-tempfile v21.0.2
+  Downloaded gix-submodule v0.28.0
+  Downloaded gix-sec v0.13.2
+  Downloaded gix-revwalk v0.29.0
+  Downloaded gix-revision v0.43.0
+  Downloaded gix-refspec v0.39.0
+  Downloaded gix-pathspec v0.16.1
+  Downloaded gix-packetline v0.21.2
+  Downloaded futures v0.3.31
+  Downloaded elliptic-curve v0.13.8
+  Downloaded crossbeam-epoch v0.9.18
+  Downloaded convert_case v0.10.0
+  Downloaded cbc v0.1.2
+  Downloaded byteorder-lite v0.1.0
+  Downloaded base64ct v1.8.3
+  Downloaded aws-smithy-json v0.61.9
+  Downloaded aws-smithy-http v0.62.6
+  Downloaded async-executor v1.13.3
+  Downloaded async-broadcast v0.7.2
+  Downloaded clap_lex v1.0.0
+  Downloaded fixed_decimal v0.7.1
+  Downloaded deranged v0.5.5
+  Downloaded dbus-secret-service v4.1.0
+  Downloaded beef v0.5.2
+  Downloaded gix-quote v0.7.0
+  Downloaded bit-set v0.5.3
+  Downloaded aead v0.5.2
+  Downloaded csv-core v0.1.13
+  Downloaded derivative v2.2.0
+  Downloaded diff v0.1.13
+  Downloaded darling v0.23.0
+  Downloaded darling v0.21.3
+  Downloaded bytestring v1.5.0
+  Downloaded aws-smithy-observability v0.1.5
+  Downloaded gix-error v0.2.1
+  Downloaded gix-commitgraph v0.35.0
+  Downloaded gix-attributes v0.31.0
+  Downloaded foldhash v0.2.0
+  Downloaded enumflags2 v0.7.12
+  Downloaded gix-hashtable v0.13.0
+  Downloaded futures-io v0.3.31
+  Downloaded fs_extra v1.3.0
+  Downloaded foldhash v0.1.5
+  Downloaded ff v0.13.1
+  Downloaded fdeflate v0.3.7
+  Downloaded faster-hex v0.10.0
+  Downloaded enumflags2_derive v0.7.12
+  Downloaded ena v0.14.3
+  Downloaded ed25519 v2.2.3
+  Downloaded critical-section v1.2.0
+  Downloaded base64-simd v0.8.0
+  Downloaded env_home v0.1.0
+  Downloaded debugserver-types v0.5.0
+  Downloaded data-encoding v2.10.0
+  Downloaded crypto_box v0.9.1
+  Downloaded asn1-rs-derive v0.6.0
+  Downloaded block-padding v0.3.3
+  Downloaded enum-as-inner v0.6.1
+  Downloaded color_quant v1.1.0
+  Downloaded actix-utils v3.0.1
+  Downloaded aws-smithy-query v0.60.9
+  Downloaded event-listener-strategy v0.5.4
+  Downloaded event-listener v5.4.1
+  Downloaded endian-type v0.2.0
+  Downloaded either v1.15.0
+  Downloaded ecdsa v0.16.9
+  Downloaded dupe v0.9.1
+  Downloaded dashmap v6.1.0
+  Downloaded futures-sink v0.3.31
+  Downloaded fastrand v2.3.0
+  Downloaded endi v1.1.1
+  Downloaded dupe_derive v0.9.1
+  Downloaded ctor v0.1.26
+  Downloaded base16ct v0.2.0
+  Downloaded fd-lock v4.0.4
+  Downloaded debugid v0.8.0
+  Downloaded crypto_secretbox v0.1.1
+  Downloaded dirs-sys v0.5.0
+  Downloaded cmp_any v0.8.1
+  Downloaded display_container v0.9.0
+  Downloaded dunce v1.0.5
+  Downloaded document-features v0.2.12
+  Downloaded darling_macro v0.23.0
+  Downloaded crunchy v0.2.4
+  Downloaded bit-vec v0.6.3
+  Downloaded chunked_transfer v1.5.0
+  Downloaded cfg_aliases v0.1.1
+  Downloaded atomic-waker v1.1.2
+  Downloaded allocative_derive v0.3.3
+  Downloaded asynk-strim v0.1.5
+  Downloaded asn1-rs-impl v0.2.0
+  Downloaded actix-server v2.6.0
+  Downloaded aws-lc-sys v0.39.0
+   Compiling serde_core v1.0.228
+   Compiling rustversion v1.0.22
+   Compiling quote v1.0.44
+   Compiling jobserver v0.1.34
+   Compiling generic-array v0.14.7
+   Compiling regex-automata v0.4.13
+   Compiling mio v1.1.1
+   Compiling tracing-core v0.1.36
+   Compiling futures-channel v0.3.31
+   Compiling futures-task v0.3.31
+error: This wasm target is unsupported by mio. If using Tokio, disable the net feature.
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/lib.rs:44:1
+   |
+44 | compile_error!("This wasm target is unsupported by mio. If using Tokio, disable the net feature.");
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0432]: unresolved import `crate::sys::IoSourceState`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/io_source.rs:14:5
+   |
+14 | use crate::sys::IoSourceState;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^ no `IoSourceState` in `sys`
+
+error[E0432]: unresolved import `crate::sys::tcp`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/listener.rs:20:5
+   |
+20 |     tcp::{bind, listen, new_for_addr},
+   |     ^^^ could not find `tcp` in `sys`
+
+error[E0432]: unresolved import `crate::sys::tcp`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/stream.rs:17:17
+   |
+17 | use crate::sys::tcp::{connect, new_for_addr};
+   |                 ^^^ could not find `tcp` in `sys`
+
+error[E0433]: failed to resolve: could not find `Selector` in `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/poll.rs:323:18
+    |
+323 |             sys::Selector::new().map(|selector| Poll {
+    |                  ^^^^^^^^ could not find `Selector` in `sys`
+
+error[E0433]: failed to resolve: could not find `event` in `sys`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:24:14
+   |
+24 |         sys::event::token(&self.inner)
+   |              ^^^^^ could not find `event` in `sys`
+
+error[E0433]: failed to resolve: could not find `event` in `sys`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:38:14
+   |
+38 |         sys::event::is_readable(&self.inner)
+   |              ^^^^^ could not find `event` in `sys`
+
+error[E0433]: failed to resolve: could not find `event` in `sys`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:43:14
+   |
+43 |         sys::event::is_writable(&self.inner)
+   |              ^^^^^ could not find `event` in `sys`
+
+error[E0433]: failed to resolve: could not find `event` in `sys`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:68:14
+   |
+68 |         sys::event::is_error(&self.inner)
+   |              ^^^^^ could not find `event` in `sys`
+
+error[E0433]: failed to resolve: could not find `event` in `sys`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:99:14
+   |
+99 |         sys::event::is_read_closed(&self.inner)
+   |              ^^^^^ could not find `event` in `sys`
+
+error[E0433]: failed to resolve: could not find `event` in `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:129:14
+    |
+129 |         sys::event::is_write_closed(&self.inner)
+    |              ^^^^^ could not find `event` in `sys`
+
+error[E0433]: failed to resolve: could not find `event` in `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:151:14
+    |
+151 |         sys::event::is_priority(&self.inner)
+    |              ^^^^^ could not find `event` in `sys`
+
+error[E0433]: failed to resolve: could not find `event` in `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:173:14
+    |
+173 |         sys::event::is_aio(&self.inner)
+    |              ^^^^^ could not find `event` in `sys`
+
+error[E0433]: failed to resolve: could not find `event` in `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:183:14
+    |
+183 |         sys::event::is_lio(&self.inner)
+    |              ^^^^^ could not find `event` in `sys`
+
+error[E0433]: failed to resolve: could not find `event` in `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:221:26
+    |
+221 |                     sys::event::debug_details(f, self.0)
+    |                          ^^^^^ could not find `event` in `sys`
+
+error[E0433]: failed to resolve: could not find `tcp` in `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/listener.rs:110:18
+    |
+110 |             sys::tcp::accept(inner).map(|(stream, addr)| (TcpStream::from_std(stream), addr))
+    |                  ^^^ could not find `tcp` in `sys`
+
+error[E0433]: failed to resolve: could not find `udp` in `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/udp.rs:126:14
+    |
+126 |         sys::udp::bind(addr).map(UdpSocket::from_std)
+    |              ^^^ could not find `udp` in `sys`
+
+error[E0433]: failed to resolve: could not find `udp` in `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/udp.rs:548:14
+    |
+548 |         sys::udp::only_v6(&self.inner)
+    |              ^^^ could not find `udp` in `sys`
+
+error[E0425]: cannot find type `Selector` in module `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/poll.rs:274:20
+    |
+274 |     selector: sys::Selector,
+    |                    ^^^^^^^^ not found in `sys`
+
+error[E0425]: cannot find type `Selector` in module `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/poll.rs:732:44
+    |
+732 |     pub(crate) fn selector(&self) -> &sys::Selector {
+    |                                            ^^^^^^^^ not found in `sys`
+
+error[E0425]: cannot find type `Waker` in module `sys`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/waker.rs:79:17
+   |
+79 |     inner: sys::Waker,
+   |                 ^^^^^ not found in `sys`
+   |
+help: consider importing one of these structs
+   |
+ 1 + use crate::Waker;
+   |
+ 1 + use std::task::Waker;
+   |
+help: if you import `Waker`, refer to it directly
+   |
+79 -     inner: sys::Waker,
+79 +     inner: Waker,
+   |
+
+error[E0433]: failed to resolve: could not find `Waker` in `sys`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/waker.rs:87:14
+   |
+87 |         sys::Waker::new(registry.selector(), token).map(|inner| Waker { inner })
+   |              ^^^^^ could not find `Waker` in `sys`
+   |
+help: consider importing one of these structs
+   |
+ 1 + use crate::Waker;
+   |
+ 1 + use std::task::Waker;
+   |
+help: if you import `Waker`, refer to it directly
+   |
+87 -         sys::Waker::new(registry.selector(), token).map(|inner| Waker { inner })
+87 +         Waker::new(registry.selector(), token).map(|inner| Waker { inner })
+   |
+
+error[E0425]: cannot find type `Event` in module `sys`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:18:17
+   |
+18 |     inner: sys::Event,
+   |                 ^^^^^ not found in `sys`
+   |
+help: consider importing this struct through its public re-export
+   |
+ 1 + use crate::event::Event;
+   |
+help: if you import `Event`, refer to it directly
+   |
+18 -     inner: sys::Event,
+18 +     inner: Event,
+   |
+
+error[E0425]: cannot find type `Event` in module `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:187:55
+    |
+187 |     pub(crate) fn from_sys_event_ref(sys_event: &sys::Event) -> &Event {
+    |                                                       ^^^^^ not found in `sys`
+    |
+help: consider importing this struct through its public re-export
+    |
+  1 + use crate::event::Event;
+    |
+help: if you import `Event`, refer to it directly
+    |
+187 -     pub(crate) fn from_sys_event_ref(sys_event: &sys::Event) -> &Event {
+187 +     pub(crate) fn from_sys_event_ref(sys_event: &Event) -> &Event {
+    |
+
+error[E0425]: cannot find type `Event` in module `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:191:41
+    |
+191 |             &*(sys_event as *const sys::Event as *const Event)
+    |                                         ^^^^^ not found in `sys`
+    |
+help: consider importing this struct through its public re-export
+    |
+  1 + use crate::event::Event;
+    |
+help: if you import `Event`, refer to it directly
+    |
+191 -             &*(sys_event as *const sys::Event as *const Event)
+191 +             &*(sys_event as *const Event as *const Event)
+    |
+
+error[E0425]: cannot find type `Event` in module `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/event.rs:217:46
+    |
+217 |             struct EventDetails<'a>(&'a sys::Event);
+    |                                              ^^^^^ not found in `sys`
+    |
+help: consider importing this struct through its public re-export
+    |
+  1 + use crate::event::Event;
+    |
+help: if you import `Event`, refer to it directly
+    |
+217 -             struct EventDetails<'a>(&'a sys::Event);
+217 +             struct EventDetails<'a>(&'a Event);
+    |
+
+error[E0425]: cannot find type `Events` in module `sys`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/events.rs:43:17
+   |
+43 |     inner: sys::Events,
+   |                 ^^^^^^ not found in `sys`
+   |
+help: consider importing this struct through its public re-export
+   |
+ 1 + use crate::Events;
+   |
+help: if you import `Events`, refer to it directly
+   |
+43 -     inner: sys::Events,
+43 +     inner: Events,
+   |
+
+error[E0433]: failed to resolve: could not find `Events` in `sys`
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/events.rs:94:25
+   |
+94 |             inner: sys::Events::with_capacity(capacity),
+   |                         ^^^^^^ could not find `Events` in `sys`
+   |
+help: consider importing this struct through its public re-export
+   |
+ 1 + use crate::Events;
+   |
+help: if you import `Events`, refer to it directly
+   |
+94 -             inner: sys::Events::with_capacity(capacity),
+94 +             inner: Events::with_capacity(capacity),
+   |
+
+error[E0425]: cannot find type `Events` in module `sys`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/events.rs:189:47
+    |
+189 |     pub(crate) fn sys(&mut self) -> &mut sys::Events {
+    |                                               ^^^^^^ not found in `sys`
+    |
+help: consider importing this struct through its public re-export
+    |
+  1 + use crate::Events;
+    |
+help: if you import `Events`, refer to it directly
+    |
+189 -     pub(crate) fn sys(&mut self) -> &mut sys::Events {
+189 +     pub(crate) fn sys(&mut self) -> &mut Events {
+    |
+
+error[E0425]: cannot find value `listener` in this scope
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/listener.rs:81:24
+   |
+81 |         set_reuseaddr(&listener.inner, true)?;
+   |                        ^^^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `listener` in this scope
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/listener.rs:83:15
+   |
+83 |         bind(&listener.inner, addr)?;
+   |               ^^^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `listener` in this scope
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/listener.rs:84:17
+   |
+84 |         listen(&listener.inner, LISTEN_BACKLOG_SIZE)?;
+   |                 ^^^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `listener` in this scope
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/listener.rs:85:12
+   |
+85 |         Ok(listener)
+   |            ^^^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `stream` in this scope
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/stream.rs:97:18
+   |
+97 |         connect(&stream.inner, addr)?;
+   |                  ^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `stream` in this scope
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/stream.rs:98:12
+   |
+98 |         Ok(stream)
+   |            ^^^^^^ not found in this scope
+
+   Compiling syn v2.0.114
+error[E0433]: failed to resolve: use of unresolved module or unlinked crate `libc`
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/sys/mod.rs:147:45
+    |
+147 | pub(crate) const LISTEN_BACKLOG_SIZE: i32 = libc::SOMAXCONN;
+    |                                             ^^^^ use of unresolved module or unlinked crate `libc`
+    |
+    = help: if you wanted to use a crate named `libc`, use `cargo add libc` to add it to your `Cargo.toml`
+
+error[E0425]: cannot find function `set_reuseaddr` in this scope
+  --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/listener.rs:81:9
+   |
+81 |         set_reuseaddr(&listener.inner, true)?;
+   |         ^^^^^^^^^^^^^ not found in this scope
+
+error[E0599]: no method named `register` found for struct `IoSource<std::net::TcpListener>` in the current scope
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/listener.rs:153:20
+    |
+153 |         self.inner.register(registry, token, interests)
+    |                    ^^^^^^^^ method not found in `IoSource<std::net::TcpListener>`
+    |
+   ::: /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/io_source.rs:37:1
+    |
+ 37 | pub struct IoSource<T> {
+    | ---------------------- method `register` not found for this struct
+    |
+    = help: items from traits can only be used if the trait is implemented and in scope
+note: `Source` defines an item `register`, perhaps you need to implement it
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/source.rs:75:1
+    |
+ 75 | pub trait Source {
+    | ^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `reregister` found for struct `IoSource<std::net::TcpListener>` in the current scope
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/listener.rs:162:20
+    |
+162 |         self.inner.reregister(registry, token, interests)
+    |                    ^^^^^^^^^^ method not found in `IoSource<std::net::TcpListener>`
+    |
+   ::: /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/io_source.rs:37:1
+    |
+ 37 | pub struct IoSource<T> {
+    | ---------------------- method `reregister` not found for this struct
+    |
+    = help: items from traits can only be used if the trait is implemented and in scope
+note: `Source` defines an item `reregister`, perhaps you need to implement it
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/source.rs:75:1
+    |
+ 75 | pub trait Source {
+    | ^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `deregister` found for struct `IoSource<std::net::TcpListener>` in the current scope
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/listener.rs:166:20
+    |
+166 |         self.inner.deregister(registry)
+    |                    ^^^^^^^^^^ method not found in `IoSource<std::net::TcpListener>`
+    |
+   ::: /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/io_source.rs:37:1
+    |
+ 37 | pub struct IoSource<T> {
+    | ---------------------- method `deregister` not found for this struct
+    |
+    = help: items from traits can only be used if the trait is implemented and in scope
+note: `Source` defines an item `deregister`, perhaps you need to implement it
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/source.rs:75:1
+    |
+ 75 | pub trait Source {
+    | ^^^^^^^^^^^^^^^^
+
+error[E0308]: mismatched types
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/listener.rs:289:9
+    |
+289 | /         unsafe {
+290 | |             #[cfg(any(unix, target_os = "hermit", target_os = "wasi"))]
+291 | |             {
+292 | |                 net::TcpListener::from_raw_fd(listener.into_raw_fd())
+...   |
+298 | |         }
+    | |_________^ expected `TcpListener`, found `()`
+
+error[E0599]: no method named `register` found for struct `IoSource<std::net::TcpStream>` in the current scope
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/stream.rs:334:20
+    |
+334 |         self.inner.register(registry, token, interests)
+    |                    ^^^^^^^^ method not found in `IoSource<std::net::TcpStream>`
+    |
+   ::: /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/io_source.rs:37:1
+    |
+ 37 | pub struct IoSource<T> {
+    | ---------------------- method `register` not found for this struct
+    |
+    = help: items from traits can only be used if the trait is implemented and in scope
+note: `Source` defines an item `register`, perhaps you need to implement it
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/source.rs:75:1
+    |
+ 75 | pub trait Source {
+    | ^^^^^^^^^^^^^^^^
+
+   Compiling cc v1.2.55
+error[E0599]: no method named `reregister` found for struct `IoSource<std::net::TcpStream>` in the current scope
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/stream.rs:343:20
+    |
+343 |         self.inner.reregister(registry, token, interests)
+    |                    ^^^^^^^^^^ method not found in `IoSource<std::net::TcpStream>`
+    |
+   ::: /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/io_source.rs:37:1
+    |
+ 37 | pub struct IoSource<T> {
+    | ---------------------- method `reregister` not found for this struct
+    |
+    = help: items from traits can only be used if the trait is implemented and in scope
+note: `Source` defines an item `reregister`, perhaps you need to implement it
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/source.rs:75:1
+    |
+ 75 | pub trait Source {
+    | ^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `deregister` found for struct `IoSource<std::net::TcpStream>` in the current scope
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/stream.rs:347:20
+    |
+347 |         self.inner.deregister(registry)
+    |                    ^^^^^^^^^^ method not found in `IoSource<std::net::TcpStream>`
+    |
+   ::: /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/io_source.rs:37:1
+    |
+ 37 | pub struct IoSource<T> {
+    | ---------------------- method `deregister` not found for this struct
+    |
+    = help: items from traits can only be used if the trait is implemented and in scope
+note: `Source` defines an item `deregister`, perhaps you need to implement it
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/source.rs:75:1
+    |
+ 75 | pub trait Source {
+    | ^^^^^^^^^^^^^^^^
+
+error[E0308]: mismatched types
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/tcp/stream.rs:470:9
+    |
+470 | /         unsafe {
+471 | |             #[cfg(any(unix, target_os = "hermit", target_os = "wasi"))]
+472 | |             {
+473 | |                 net::TcpStream::from_raw_fd(stream.into_raw_fd())
+...   |
+479 | |         }
+    | |_________^ expected `TcpStream`, found `()`
+
+error[E0599]: no method named `register` found for struct `IoSource<std::net::UdpSocket>` in the current scope
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/udp.rs:626:20
+    |
+626 |         self.inner.register(registry, token, interests)
+    |                    ^^^^^^^^ method not found in `IoSource<std::net::UdpSocket>`
+    |
+   ::: /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/io_source.rs:37:1
+    |
+ 37 | pub struct IoSource<T> {
+    | ---------------------- method `register` not found for this struct
+    |
+    = help: items from traits can only be used if the trait is implemented and in scope
+note: `Source` defines an item `register`, perhaps you need to implement it
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/source.rs:75:1
+    |
+ 75 | pub trait Source {
+    | ^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `reregister` found for struct `IoSource<std::net::UdpSocket>` in the current scope
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/udp.rs:635:20
+    |
+635 |         self.inner.reregister(registry, token, interests)
+    |                    ^^^^^^^^^^ method not found in `IoSource<std::net::UdpSocket>`
+    |
+   ::: /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/io_source.rs:37:1
+    |
+ 37 | pub struct IoSource<T> {
+    | ---------------------- method `reregister` not found for this struct
+    |
+    = help: items from traits can only be used if the trait is implemented and in scope
+note: `Source` defines an item `reregister`, perhaps you need to implement it
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/source.rs:75:1
+    |
+ 75 | pub trait Source {
+    | ^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `deregister` found for struct `IoSource<std::net::UdpSocket>` in the current scope
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/udp.rs:639:20
+    |
+639 |         self.inner.deregister(registry)
+    |                    ^^^^^^^^^^ method not found in `IoSource<std::net::UdpSocket>`
+    |
+   ::: /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/io_source.rs:37:1
+    |
+ 37 | pub struct IoSource<T> {
+    | ---------------------- method `deregister` not found for this struct
+    |
+    = help: items from traits can only be used if the trait is implemented and in scope
+note: `Source` defines an item `deregister`, perhaps you need to implement it
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/event/source.rs:75:1
+    |
+ 75 | pub trait Source {
+    | ^^^^^^^^^^^^^^^^
+
+error[E0308]: mismatched types
+   --> /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mio-1.1.1/src/net/udp.rs:762:9
+    |
+762 | /         unsafe {
+763 | |             #[cfg(any(unix, target_os = "hermit", target_os = "wasi"))]
+764 | |             {
+765 | |                 net::UdpSocket::from_raw_fd(socket.into_raw_fd())
+...   |
+771 | |         }
+    | |_________^ expected `UdpSocket`, found `()`
+
+Some errors have detailed explanations: E0308, E0425, E0432, E0433, E0599.
+For more information about an error, try `rustc --explain E0308`.
+error: could not compile `mio` (lib) due to 49 previous errors
+warning: build failed, waiting for other jobs to finish...

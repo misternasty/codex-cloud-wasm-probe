@@ -1,0 +1,44 @@
+{
+  "plan_type": "plus",
+  "rate_limit": {
+    "allowed": false,
+    "limit_reached": true,
+    "primary_window": {
+      "used_percent": 100,
+      "limit_window_seconds": 18000,
+      "reset_after_seconds": 3600,
+      "reset_at": 1766065000
+    },
+    "secondary_window": {
+      "used_percent": 40,
+      "limit_window_seconds": 604800,
+      "reset_after_seconds": 86400,
+      "reset_at": 1766669800
+    }
+  },
+  "credits": {
+    "has_credits": true,
+    "unlimited": false,
+    "balance": "12.34"
+  },
+  "additional_rate_limits": [
+    {
+      "limit_name": "Code review",
+      "metered_feature": "codex_review",
+      "rate_limit": {
+        "allowed": true,
+        "limit_reached": false,
+        "primary_window": {
+          "used_percent": 10,
+          "limit_window_seconds": 3600,
+          "reset_after_seconds": 600,
+          "reset_at": 1766062000
+        }
+      }
+    }
+  ],
+  "rate_limit_reached_type": {
+    "type": "rate_limit_reached"
+  }
+}
+
