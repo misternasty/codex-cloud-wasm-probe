@@ -8,6 +8,10 @@ The direct upstream probes fail because native runtime/auth/client dependencies 
 
 An optional local bridge was later added for explicitly opted-in live tests. It keeps auth on localhost and lets the browser continue using the WASM protocol layer for request construction and response parsing.
 
+A browser direct transport spike was then run from `http://127.0.0.1:5173`. The auth refresh endpoint succeeded from browser JS, but direct ChatGPT backend WHAM task calls failed CORS preflight with status 400. That blocks the pure-browser target path for the tested routes.
+
+A Chromium extension transport spike was then run from the same app origin using external extension messaging. The MV3 service worker successfully called the WHAM environment, create-task, and task-detail routes with bearer/account headers. The created task itself failed with `git_not_found` in the selected Codex environment, but the extension-origin transport was accepted and task polling worked.
+
 ## What Compiled
 
 - `cargo test -p codex-cloud-protocol`: passed in Docker.
@@ -27,15 +31,18 @@ Failure classes:
 - No upstream feature boundary for protocol-only task code.
 - Auth manager and local credential storage coupling.
 - Native HTTP setup assumptions: custom CA/native roots, cookie store, user-agent/account routing, and bearer/auth provider conversion.
+- Pure page JavaScript transport to `chatgpt.com/backend-api/wham/...`: failed CORS preflight.
+- Extension-created task execution in the selected environment: task reached `failed` with `git_not_found`; this is separate from transport acceptance.
 
 ## Recommended Product Direction
 
-Choose **A. Pause until OpenAI exposes/documented Cloud task API** for direct browser-to-Codex-Cloud delegation.
+For pure browser-page delegation, choose **A. Pause until OpenAI exposes/documented Cloud task API**.
 
 Practical fallback:
 
 - Use official GitHub/IDE/Cloud delegation surfaces where possible.
-- If experimentation must continue, use the local bridge in `docs/06-local-bridge.md` or a server bridge that owns supported auth and treats this repo's protocol layer as browser-side request/response glue.
+- If experimentation must continue, use the extension bridge in `docs/08-extension-transport-spike.md` as the productized local bridge candidate, with the Node bridge in `docs/06-local-bridge.md` as the reference implementation.
+- Do not pursue a pure browser transport against `chatgpt.com/backend-api/wham/...` unless CORS behavior changes or OpenAI publishes a supported app-origin API.
 - Keep undocumented browser delegation as internal research only.
 
 ## If OpenAI Publishes A Codex Cloud API

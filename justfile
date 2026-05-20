@@ -16,6 +16,15 @@ demo:
 bridge:
     node bridge/bridge-server.mjs
 
+browser-direct-spike:
+    cd web-demo && npm run spike:browser-direct
+
+browser-direct-spike-live:
+    cd web-demo && npm run spike:browser-direct:live
+
+extension-spike:
+    cd web-demo && npm run spike:extension
+
 probe-upstream:
     upstream-probe/scripts/try_backend_client_wasm.sh
     upstream-probe/scripts/try_chatgpt_client_wasm.sh

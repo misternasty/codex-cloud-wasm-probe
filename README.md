@@ -44,6 +44,8 @@ The bridge reads repo-root `auth.json` server-side, adds supported ChatGPT beare
 - Auth/platform memo: `docs/04-auth-and-browser-constraints.md`
 - Final findings: `docs/05-findings-and-next-steps.md`
 - Local bridge: `docs/06-local-bridge.md`
+- Browser direct transport spike: `docs/07-browser-direct-transport-spike.md`
+- Extension transport spike: `docs/08-extension-transport-spike.md`
 
 ## Non-Goals
 

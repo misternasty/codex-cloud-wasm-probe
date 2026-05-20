@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Codex Cloud Revision Bridge",
+  "description": "Experimental typed bridge for Codex Cloud task transport from an allowed app origin.",
+  "version": "0.1.0",
+  "permissions": ["storage", "alarms"],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://auth.openai.com/*"
+  ],
+  "externally_connectable": {
+    "matches": [
+      "http://127.0.0.1/*"
+    ]
+  },
+  "background": {
+    "service_worker": "background.mjs",
+    "type": "module"
+  }
+}
