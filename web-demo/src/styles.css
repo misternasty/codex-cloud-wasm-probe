@@ -206,15 +206,29 @@ h2 {
 
 .parser-panel,
 .output-panel,
-.bridge-panel {
+.bridge-panel,
+.extension-panel {
   min-height: 390px;
 }
 
-.bridge-controls {
+.bridge-controls,
+.extension-controls {
   display: grid;
   grid-template-columns: minmax(210px, 1fr) minmax(170px, 1fr);
   gap: 8px;
   margin-bottom: 10px;
+}
+
+.extension-controls {
+  grid-template-columns: minmax(180px, 1fr) minmax(190px, 1fr);
+}
+
+#extension-upload-url {
+  grid-column: 1 / -1;
+}
+
+.extension-watchbar {
+  justify-content: flex-start;
 }
 
 .toolbar {
@@ -335,8 +349,13 @@ h2 {
     justify-content: stretch;
   }
 
-  .bridge-controls {
+  .bridge-controls,
+  .extension-controls {
     grid-template-columns: 1fr;
+  }
+
+  #extension-upload-url {
+    grid-column: auto;
   }
 
   #fixture-select,

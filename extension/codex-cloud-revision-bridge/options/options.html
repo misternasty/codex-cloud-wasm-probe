@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Codex Cloud Revision Bridge</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="options-shell">
+      <header>
+        <h1>Codex Cloud Revision Bridge</h1>
+      </header>
+
+      <section class="panel">
+        <h2>Auth Vault</h2>
+        <label class="file-row">
+          <span>Import auth.json</span>
+          <input id="auth-file" type="file" accept="application/json,.json" />
+        </label>
+
+        <dl class="status-grid">
+          <div><dt>Imported</dt><dd id="status-imported">no</dd></div>
+          <div><dt>Auth mode</dt><dd id="status-mode">n/a</dd></div>
+          <div><dt>Refresh token</dt><dd id="status-refresh">n/a</dd></div>
+          <div><dt>Access expires</dt><dd id="status-expires">n/a</dd></div>
+          <div><dt>Account ID</dt><dd id="status-account">n/a</dd></div>
+          <div><dt>FedRAMP</dt><dd id="status-fedramp">n/a</dd></div>
+        </dl>
+
+        <div class="button-row">
+          <button id="refresh-auth" type="button">Refresh auth now</button>
+          <button id="clear-auth" type="button">Clear imported auth</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Task Watches</h2>
+        <button id="refresh-watches" type="button">Refresh watches</button>
+        <pre id="watch-output"></pre>
+      </section>
+
+      <p id="message" role="status"></p>
+    </main>
+    <script type="module" src="options.mjs"></script>
+  </body>
+</html>

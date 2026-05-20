@@ -9,6 +9,8 @@
     "spike:browser-direct": "node scripts/browser-direct-transport-spike.mjs",
     "spike:browser-direct:live": "node scripts/browser-direct-transport-spike.mjs --create-task --refresh",
     "spike:extension": "node scripts/extension-transport-spike.mjs",
+    "spike:extension:demo-revision-upload": "node scripts/demo-revision-upload-spike.mjs",
+    "test:extension": "node --test ../extension/codex-cloud-revision-bridge/test/*.test.mjs",
     "typecheck": "npm run build:wasm && tsc --noEmit",
     "build": "npm run build:wasm && tsc --noEmit && vite build"
   },

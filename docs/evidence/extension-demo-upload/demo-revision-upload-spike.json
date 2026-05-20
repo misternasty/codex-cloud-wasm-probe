@@ -1,0 +1,715 @@
+{
+  "generatedAt": "2026-05-20T04:43:46.099Z",
+  "browser": "chromium",
+  "headless": false,
+  "origin": "http://127.0.0.1:5173",
+  "extensionPath": "/Users/doughuman/codex-cloud-wasm-probe/extension/codex-cloud-revision-bridge",
+  "receiverUrl": "http://127.0.0.1:8788/demo/revision-manifests",
+  "auth": {
+    "authPath": "/Users/doughuman/codex-cloud-wasm-probe/auth.json",
+    "authMode": "chatgpt",
+    "hasAccessToken": true,
+    "hasRefreshToken": true
+  },
+  "extensionId": "pfcphfnkjoanhcpjegmfklikkmjgobnn",
+  "rpc": {
+    "ping": {
+      "name": "PING",
+      "type": "PING",
+      "ok": true,
+      "transportOk": true,
+      "extensionOk": true,
+      "elapsedMs": 15,
+      "error": null,
+      "data": {
+        "pong": true,
+        "extension": "codex-cloud-revision-bridge",
+        "version": "0.1.0"
+      }
+    },
+    "authImport": {
+      "name": "AUTH_IMPORT_JSON",
+      "type": "AUTH_IMPORT_JSON",
+      "ok": true,
+      "transportOk": true,
+      "extensionOk": true,
+      "elapsedMs": 1,
+      "error": null,
+      "data": {
+        "hasAuth": true,
+        "authMode": "chatgpt",
+        "hasAccountId": true,
+        "hasAccessToken": true,
+        "hasRefreshToken": true,
+        "accessTokenExpiresAt": "2026-05-30T02:14:52.000Z",
+        "accessTokenExpiresInSeconds": 855065,
+        "isFedrampAccount": false
+      }
+    },
+    "authStatus": {
+      "name": "AUTH_STATUS",
+      "type": "AUTH_STATUS",
+      "ok": true,
+      "transportOk": true,
+      "extensionOk": true,
+      "elapsedMs": 1,
+      "error": null,
+      "data": {
+        "hasAuth": true,
+        "authMode": "chatgpt",
+        "hasAccountId": true,
+        "hasAccessToken": true,
+        "hasRefreshToken": true,
+        "accessTokenExpiresAt": "2026-05-30T02:14:52.000Z",
+        "accessTokenExpiresInSeconds": 855065,
+        "isFedrampAccount": false
+      }
+    },
+    "environments": {
+      "name": "ENVIRONMENTS_LIST",
+      "type": "ENVIRONMENTS_LIST",
+      "ok": true,
+      "transportOk": true,
+      "extensionOk": true,
+      "elapsedMs": 281,
+      "error": null,
+      "data": {
+        "count": 3,
+        "selectedEnvironmentId": null,
+        "environments": [
+          {
+            "id": "684241939cf08191b421946825f95baa",
+            "label": "misternasty/advanced-audio-analysis",
+            "is_pinned": false,
+            "task_count": 0
+          },
+          {
+            "id": "6a0996f616e4819194cac7b1eb26123e",
+            "label": "misternasty/infinite-monkey-syndicate",
+            "is_pinned": false,
+            "task_count": 5
+          },
+          {
+            "id": "697caf0b852c8191b52f8e03455c98a4",
+            "label": "misternasty/notch-clippy",
+            "is_pinned": false,
+            "task_count": 1
+          }
+        ]
+      }
+    },
+    "createDemo": {
+      "name": "REVISION_DEMO_TASK_CREATE",
+      "type": "REVISION_DEMO_TASK_CREATE",
+      "ok": true,
+      "transportOk": true,
+      "extensionOk": true,
+      "elapsedMs": 2620,
+      "error": null,
+      "data": {
+        "taskId": "task_e_6a0d3c04681c832cb019660559a5dc2f",
+        "jobId": "job_20260520044347_45eb9243",
+        "manifestPath": "jobs/job_20260520044347_45eb9243/manifest.final.json"
+      }
+    },
+    "watchStart": {
+      "name": "TASK_WATCH_START",
+      "type": "TASK_WATCH_START",
+      "ok": true,
+      "transportOk": true,
+      "extensionOk": true,
+      "elapsedMs": 10,
+      "error": null,
+      "data": {
+        "watchId": "watch_1779252229846_3ae97fc1",
+        "taskId": "task_e_6a0d3c04681c832cb019660559a5dc2f",
+        "jobId": "job_20260520044347_45eb9243",
+        "manifestPath": "jobs/job_20260520044347_45eb9243/manifest.final.json",
+        "status": "watching",
+        "pollCount": 0,
+        "lastTaskTurnStatus": null,
+        "lastErrorCode": null,
+        "lastErrorMessage": null,
+        "manifest": null,
+        "upload": {
+          "enabled": true,
+          "targetUrl": "http://127.0.0.1:8788/demo/revision-manifests",
+          "uploadedAt": null,
+          "uploadResponseSummary": null
+        }
+      }
+    }
+  },
+  "environmentSummary": {
+    "count": 3,
+    "selectedEnvironmentId": "684241939cf08191b421946825f95baa",
+    "environments": [
+      {
+        "id": "684241939cf08191b421946825f95baa",
+        "label": "misternasty/advanced-audio-analysis",
+        "is_pinned": false,
+        "task_count": 0
+      },
+      {
+        "id": "6a0996f616e4819194cac7b1eb26123e",
+        "label": "misternasty/infinite-monkey-syndicate",
+        "is_pinned": false,
+        "task_count": 5
+      },
+      {
+        "id": "697caf0b852c8191b52f8e03455c98a4",
+        "label": "misternasty/notch-clippy",
+        "is_pinned": false,
+        "task_count": 1
+      }
+    ]
+  },
+  "task": {
+    "taskId": "task_e_6a0d3c04681c832cb019660559a5dc2f",
+    "jobId": "job_20260520044347_45eb9243",
+    "manifestPath": "jobs/job_20260520044347_45eb9243/manifest.final.json",
+    "taskUrl": "https://chatgpt.com/codex/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f"
+  },
+  "watchId": "watch_1779252229846_3ae97fc1",
+  "watchPolls": [
+    {
+      "at": "2026-05-20T04:43:50.242Z",
+      "pollNow": {
+        "ok": true,
+        "transportOk": true,
+        "extensionOk": true,
+        "error": null
+      },
+      "status": {
+        "watchId": "watch_1779252229846_3ae97fc1",
+        "taskId": "task_e_6a0d3c04681c832cb019660559a5dc2f",
+        "jobId": "job_20260520044347_45eb9243",
+        "manifestPath": "jobs/job_20260520044347_45eb9243/manifest.final.json",
+        "status": "watching",
+        "pollCount": 1,
+        "lastTaskTurnStatus": "in_progress",
+        "lastErrorCode": null,
+        "lastErrorMessage": null,
+        "manifest": null,
+        "upload": {
+          "enabled": true,
+          "targetUrl": "http://127.0.0.1:8788/demo/revision-manifests",
+          "uploadedAt": null,
+          "uploadResponseSummary": null
+        }
+      }
+    },
+    {
+      "at": "2026-05-20T04:44:00.684Z",
+      "pollNow": {
+        "ok": true,
+        "transportOk": true,
+        "extensionOk": true,
+        "error": null
+      },
+      "status": {
+        "watchId": "watch_1779252229846_3ae97fc1",
+        "taskId": "task_e_6a0d3c04681c832cb019660559a5dc2f",
+        "jobId": "job_20260520044347_45eb9243",
+        "manifestPath": "jobs/job_20260520044347_45eb9243/manifest.final.json",
+        "status": "watching",
+        "pollCount": 2,
+        "lastTaskTurnStatus": "in_progress",
+        "lastErrorCode": null,
+        "lastErrorMessage": null,
+        "manifest": null,
+        "upload": {
+          "enabled": true,
+          "targetUrl": "http://127.0.0.1:8788/demo/revision-manifests",
+          "uploadedAt": null,
+          "uploadResponseSummary": null
+        }
+      }
+    },
+    {
+      "at": "2026-05-20T04:44:11.028Z",
+      "pollNow": {
+        "ok": true,
+        "transportOk": true,
+        "extensionOk": true,
+        "error": null
+      },
+      "status": {
+        "watchId": "watch_1779252229846_3ae97fc1",
+        "taskId": "task_e_6a0d3c04681c832cb019660559a5dc2f",
+        "jobId": "job_20260520044347_45eb9243",
+        "manifestPath": "jobs/job_20260520044347_45eb9243/manifest.final.json",
+        "status": "watching",
+        "pollCount": 3,
+        "lastTaskTurnStatus": "in_progress",
+        "lastErrorCode": null,
+        "lastErrorMessage": null,
+        "manifest": null,
+        "upload": {
+          "enabled": true,
+          "targetUrl": "http://127.0.0.1:8788/demo/revision-manifests",
+          "uploadedAt": null,
+          "uploadResponseSummary": null
+        }
+      }
+    },
+    {
+      "at": "2026-05-20T04:44:21.366Z",
+      "pollNow": {
+        "ok": true,
+        "transportOk": true,
+        "extensionOk": true,
+        "error": null
+      },
+      "status": {
+        "watchId": "watch_1779252229846_3ae97fc1",
+        "taskId": "task_e_6a0d3c04681c832cb019660559a5dc2f",
+        "jobId": "job_20260520044347_45eb9243",
+        "manifestPath": "jobs/job_20260520044347_45eb9243/manifest.final.json",
+        "status": "watching",
+        "pollCount": 4,
+        "lastTaskTurnStatus": "in_progress",
+        "lastErrorCode": null,
+        "lastErrorMessage": null,
+        "manifest": null,
+        "upload": {
+          "enabled": true,
+          "targetUrl": "http://127.0.0.1:8788/demo/revision-manifests",
+          "uploadedAt": null,
+          "uploadResponseSummary": null
+        }
+      }
+    },
+    {
+      "at": "2026-05-20T04:44:31.814Z",
+      "pollNow": {
+        "ok": true,
+        "transportOk": true,
+        "extensionOk": true,
+        "error": null
+      },
+      "status": {
+        "watchId": "watch_1779252229846_3ae97fc1",
+        "taskId": "task_e_6a0d3c04681c832cb019660559a5dc2f",
+        "jobId": "job_20260520044347_45eb9243",
+        "manifestPath": "jobs/job_20260520044347_45eb9243/manifest.final.json",
+        "status": "watching",
+        "pollCount": 5,
+        "lastTaskTurnStatus": "in_progress",
+        "lastErrorCode": null,
+        "lastErrorMessage": null,
+        "manifest": null,
+        "upload": {
+          "enabled": true,
+          "targetUrl": "http://127.0.0.1:8788/demo/revision-manifests",
+          "uploadedAt": null,
+          "uploadResponseSummary": null
+        }
+      }
+    },
+    {
+      "at": "2026-05-20T04:44:42.393Z",
+      "pollNow": {
+        "ok": true,
+        "transportOk": true,
+        "extensionOk": true,
+        "error": null
+      },
+      "status": {
+        "watchId": "watch_1779252229846_3ae97fc1",
+        "taskId": "task_e_6a0d3c04681c832cb019660559a5dc2f",
+        "jobId": "job_20260520044347_45eb9243",
+        "manifestPath": "jobs/job_20260520044347_45eb9243/manifest.final.json",
+        "status": "uploaded",
+        "pollCount": 6,
+        "lastTaskTurnStatus": "completed",
+        "lastErrorCode": null,
+        "lastErrorMessage": null,
+        "manifest": {
+          "extractedAt": "2026-05-20T04:44:42.370Z",
+          "summary": {
+            "chapter_label": "demo-chapter",
+            "job_id": "job_20260520044347_45eb9243",
+            "revisionItemCount": 1,
+            "workflow": "demo-revision-manifest"
+          }
+        },
+        "upload": {
+          "enabled": true,
+          "targetUrl": "http://127.0.0.1:8788/demo/revision-manifests",
+          "uploadedAt": "2026-05-20T04:44:42.373Z",
+          "uploadResponseSummary": {
+            "ok": true,
+            "receivedJobId": "job_20260520044347_45eb9243",
+            "storedPath": "/Users/doughuman/codex-cloud-wasm-probe/docs/evidence/extension-demo-upload/job_20260520044347_45eb9243-1779252282381.json"
+          }
+        }
+      }
+    }
+  ],
+  "finalWatch": {
+    "watchId": "watch_1779252229846_3ae97fc1",
+    "taskId": "task_e_6a0d3c04681c832cb019660559a5dc2f",
+    "jobId": "job_20260520044347_45eb9243",
+    "manifestPath": "jobs/job_20260520044347_45eb9243/manifest.final.json",
+    "status": "uploaded",
+    "pollCount": 6,
+    "lastTaskTurnStatus": "completed",
+    "lastErrorCode": null,
+    "lastErrorMessage": null,
+    "manifest": {
+      "extractedAt": "2026-05-20T04:44:42.370Z",
+      "summary": {
+        "chapter_label": "demo-chapter",
+        "job_id": "job_20260520044347_45eb9243",
+        "revisionItemCount": 1,
+        "workflow": "demo-revision-manifest"
+      }
+    },
+    "upload": {
+      "enabled": true,
+      "targetUrl": "http://127.0.0.1:8788/demo/revision-manifests",
+      "uploadedAt": "2026-05-20T04:44:42.373Z",
+      "uploadResponseSummary": {
+        "ok": true,
+        "receivedJobId": "job_20260520044347_45eb9243",
+        "storedPath": "/Users/doughuman/codex-cloud-wasm-probe/docs/evidence/extension-demo-upload/job_20260520044347_45eb9243-1779252282381.json"
+      }
+    }
+  },
+  "receiverLatest": {
+    "ok": true,
+    "receivedJobId": "job_20260520044347_45eb9243",
+    "storedPath": "/Users/doughuman/codex-cloud-wasm-probe/docs/evidence/extension-demo-upload/job_20260520044347_45eb9243-1779252282381.json",
+    "latestPath": "/Users/doughuman/codex-cloud-wasm-probe/docs/evidence/extension-demo-upload/received-demo-manifest.redacted.json"
+  },
+  "verdict": {
+    "demoRevisionUploadWorks": true,
+    "taskCreated": true,
+    "watcherStarted": true,
+    "finalWatchStatus": "uploaded",
+    "failure": null
+  },
+  "networkEvents": [
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/environments",
+      "headers": {
+        "authorization": "<redacted>",
+        "chatgpt-account-id": "<redacted>",
+        "referer": "",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/environments",
+      "status": 200,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "9fe8aeb35b39c4df-DEN",
+        "content-encoding": "br",
+        "content-type": "application/json",
+        "cross-origin-opener-policy": "same-origin-allow-popups",
+        "date": "Wed, 20 May 2026 04:43:47 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Eq9t6gOANoZigudfiIkhLOrZaos63hZta4OOru1eD%2BLT3BqvbAsqM8Togx6Vzx8PuaWS5ntIT7E0lxp7ZuznflWAzOQefj8DtZq4Z%2BSdNA2d4%2B5sPmOePomf9%2FUe\"}]}",
+        "server": "cloudflare",
+        "set-cookie": "<redacted>",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-oai-request-id": "02ddb61d-68ed-4db5-942c-04a682df3fb0",
+        "x-openai-proxy-wasm": "v0.1"
+      }
+    },
+    {
+      "event": "request",
+      "method": "POST",
+      "url": "https://chatgpt.com/backend-api/wham/tasks",
+      "headers": {
+        "authorization": "<redacted>",
+        "chatgpt-account-id": "<redacted>",
+        "referer": "",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+        "content-type": "application/json"
+      }
+    },
+    {
+      "event": "response",
+      "method": "POST",
+      "url": "https://chatgpt.com/backend-api/wham/tasks",
+      "status": 200,
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "9fe8aeb46e31c4df-DEN",
+        "content-encoding": "br",
+        "content-type": "application/json",
+        "cross-origin-opener-policy": "same-origin-allow-popups",
+        "date": "Wed, 20 May 2026 04:43:49 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=s1ACZ6GRXwpzNIkDXTmPZhIucYRhxtlpkk4XlBGhiph0fpbw3JlFIxEcnXAkrdHemBEjhZAshDp2pRknhLGtQkNziuMB2S0zyhR1pY75zfTYmeHAbFKiV0zTWEXO\"}]}",
+        "server": "cloudflare",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-oai-habitat-session": "<redacted>",
+        "x-oai-request-id": "d45a6c2d-062d-49fc-a2a9-fe04a939b22b",
+        "x-openai-proxy-wasm": "v0.1"
+      }
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "headers": {
+        "authorization": "<redacted>",
+        "chatgpt-account-id": "<redacted>",
+        "referer": "",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "status": 200,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "9fe8aec4df69a5f9-DEN",
+        "content-encoding": "br",
+        "content-type": "application/json",
+        "cross-origin-opener-policy": "same-origin-allow-popups",
+        "date": "Wed, 20 May 2026 04:43:50 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+        "priority": "u=1,i",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ahh1NZ1o9LXMgQ1OynUkXuReAOchZv2BivFfg0jQ%2B6BYqJR8A2xCY4wkwVRXn2JrPm%2BOR5XGRZf44wHQiOzz6oXA4UHHVLI%2B9TIGewsP393uSzoNBOOQzeIL1dcC\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-oai-request-id": "ba6e26f4-abcc-494f-b947-1e8ce51c4e81",
+        "x-openai-proxy-wasm": "v0.1"
+      }
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "headers": {
+        "authorization": "<redacted>",
+        "chatgpt-account-id": "<redacted>",
+        "referer": "",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "status": 200,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "9fe8af05e9caa5f9-DEN",
+        "content-encoding": "br",
+        "content-type": "application/json",
+        "cross-origin-opener-policy": "same-origin-allow-popups",
+        "date": "Wed, 20 May 2026 04:44:00 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+        "priority": "u=1,i",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=lqputbKWlMNwpe91D88FkIcQYv%2FQJacw6XspvelwmEGQ6IU2rTRagCkDRNvxe2G5npjqWQnbKcmHfNm%2FV9%2BS8J635ovSzi2B%2BSt2MAFbt0ns3Qe2bywh266z6iW2\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-oai-request-id": "bc53941f-4fa1-4369-a7a8-e2faf819a779",
+        "x-openai-proxy-wasm": "v0.1"
+      }
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "headers": {
+        "authorization": "<redacted>",
+        "chatgpt-account-id": "<redacted>",
+        "referer": "",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "status": 200,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "9fe8af470ac7a5f9-DEN",
+        "content-encoding": "br",
+        "content-type": "application/json",
+        "cross-origin-opener-policy": "same-origin-allow-popups",
+        "date": "Wed, 20 May 2026 04:44:11 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+        "priority": "u=1,i",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=xEe%2FR6T%2FEEHoJ1Gaqsx60Pbg1YIXmVGXHU4X3%2FYNTeQmrbIchzXA2iNKb4mF8BBwIfHF2B%2BcVnJegEZwfMlqYsFrl4wwc0GTcJv4dMo5%2FeuP4lk3Y6Nu88POkXL%2F\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-oai-request-id": "1953054d-e513-4f2d-a9bb-96c68e0fb9a9",
+        "x-openai-proxy-wasm": "v0.1"
+      }
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "headers": {
+        "authorization": "<redacted>",
+        "chatgpt-account-id": "<redacted>",
+        "referer": "",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "status": 200,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "9fe8af87ba4ea5f9-DEN",
+        "content-encoding": "br",
+        "content-type": "application/json",
+        "cross-origin-opener-policy": "same-origin-allow-popups",
+        "date": "Wed, 20 May 2026 04:44:21 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+        "priority": "u=1,i",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5eU2%2FF4M3cHkU5LL96CNftK7LFCDVJfwtvjuWm81TMZb8gYnR8p4vFkPa5JO03F2K9TtWCPPGLrAjbK9A3HyH8JAJCIxGYQRu%2B62Wjub6q6%2B4WZJUbx5WDjOAu8N\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-oai-request-id": "9fa53e68-79eb-4b50-ad07-57a647e518bc",
+        "x-openai-proxy-wasm": "v0.1"
+      }
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "headers": {
+        "authorization": "<redacted>",
+        "chatgpt-account-id": "<redacted>",
+        "referer": "",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "status": 200,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "9fe8afc85f66a5f9-DEN",
+        "content-encoding": "br",
+        "content-type": "application/json",
+        "cross-origin-opener-policy": "same-origin-allow-popups",
+        "date": "Wed, 20 May 2026 04:44:31 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+        "priority": "u=1,i",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qBJsykCCropV5eY7NwD5dHdKXL2Ilwd7pj%2BiycXPCz5%2F1xT0I3PDF%2F%2Bz9XAyuPR7ocyQZIxgHKICqESa7lhr13Qi9R8KXJL3zqPLdXBPtYlSfx9M7WLck1M6YOV1\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-oai-request-id": "b0a9e577-e760-4a1c-a693-4c142a45a2b5",
+        "x-openai-proxy-wasm": "v0.1"
+      }
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "headers": {
+        "authorization": "<redacted>",
+        "chatgpt-account-id": "<redacted>",
+        "referer": "",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://chatgpt.com/backend-api/wham/tasks/task_e_6a0d3c04681c832cb019660559a5dc2f",
+      "status": 200,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "9fe8b0099e9aa5f9-DEN",
+        "content-encoding": "br",
+        "content-type": "application/json",
+        "cross-origin-opener-policy": "same-origin-allow-popups",
+        "date": "Wed, 20 May 2026 04:44:42 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+        "priority": "u=1,i",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=YBOsYsVe6AzHsTsHxJKXC5%2BDJDxpjy%2FlQjbPGFAs3f5y9otkMHzKIs1g48uuA8j4hvmAE7Av%2BbS4zDqybxkfhbM3dZpG%2FFu%2BSoYURlkkiyzqADW8dM%2Bnv3FkUggV\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfExtPri",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-oai-request-id": "4170f256-fd54-4dab-a5f9-9e707ec2a5a7",
+        "x-openai-proxy-wasm": "v0.1"
+      }
+    },
+    {
+      "event": "request",
+      "method": "POST",
+      "url": "http://127.0.0.1:8788/demo/revision-manifests",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+        "content-type": "application/json",
+        "referer": ""
+      }
+    },
+    {
+      "event": "response",
+      "method": "POST",
+      "url": "http://127.0.0.1:8788/demo/revision-manifests",
+      "status": 200,
+      "headers": {
+        "access-control-allow-headers": "Content-Type",
+        "access-control-allow-methods": "GET,POST,OPTIONS",
+        "access-control-allow-origin": "*",
+        "connection": "keep-alive",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Wed, 20 May 2026 04:44:42 GMT",
+        "keep-alive": "timeout=5",
+        "transfer-encoding": "chunked"
+      }
+    }
+  ],
+  "pageConsole": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ]
+}

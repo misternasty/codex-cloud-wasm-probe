@@ -21,13 +21,14 @@ The manifest grants host permissions for:
 
 - `https://chatgpt.com/*`
 - `https://auth.openai.com/*`
+- `http://127.0.0.1/*` for the local demo manifest receiver
 
 External messaging is limited to:
 
 - manifest match pattern `http://127.0.0.1/*`
 - service-worker sender validation for origin `http://127.0.0.1:5173`
 
-For this test, `auth.json` is imported into `chrome.storage.session` through the Playwright harness. That keeps token material out of persistent extension storage and clears it with the browser session.
+For this test, `auth.json` is imported into `chrome.storage.session` through the Playwright harness. That keeps token material out of persistent extension storage and clears it with the browser session. This external auth import is enabled only by the dev extension build; the normal auth import path is the extension options page.
 
 ## Command
 
@@ -68,16 +69,16 @@ The script writes redacted evidence to:
 
 Headers such as `Authorization`, cookies, and token-bearing values are redacted from captured network metadata.
 
-## Latest Live Result
+## Live Result
 
-The live run on May 20, 2026 succeeded at the transport layer:
+The latest full live run on May 20, 2026 succeeded at the transport layer:
 
 - external page messaging to the unpacked Chromium extension succeeded,
 - `GET /wham/environments` returned HTTP 200,
-- `POST /wham/tasks` returned HTTP 200 and created `task_e_6a0d245cadd4832cb15978569bf2795d`,
+- `POST /wham/tasks` returned HTTP 200 and created `task_e_6a0d3cb90424832cb0692bbbee929947`,
 - repeated `GET /wham/tasks/{task_id}` calls returned HTTP 200.
 
-The created task reached a terminal assistant state of `failed`. A follow-up task-detail inspection showed `error.code = "git_not_found"` and message `Repository could not be found` for the selected environment. That is a Codex task/environment failure, not a rejection of the extension-origin transport.
+The created task reached terminal assistant state `completed`. Earlier runs against other environments showed useful setup failures too: one rejected task creation with HTTP 403, and the original default environment accepted creation but failed at runtime with `git_not_found`. Those were environment/setup failures, not extension-origin transport rejections.
 
 ## Interpretation
 

@@ -80,6 +80,28 @@ export function createDemoUi(root: HTMLElement, wasm: WasmApi): void {
           <textarea id="bridge-prompt" aria-label="Bridge prompt">This is a connectivity test from codex-cloud-wasm-probe. Do not edit files or open a pull request. Respond with: bridge connectivity test completed.</textarea>
         </article>
 
+        <article class="panel extension-panel">
+          <div class="panel-heading">
+            <h2>Extension Bridge</h2>
+            <div class="toolbar">
+              <button id="extension-ping" type="button">Ping</button>
+              <button id="extension-auth" type="button">Auth</button>
+              <button id="extension-envs" type="button">Envs</button>
+              <button id="extension-demo" type="button">Demo</button>
+            </div>
+          </div>
+          <div class="extension-controls">
+            <input id="extension-id" aria-label="Extension id" placeholder="extension id" />
+            <select id="extension-env-select" aria-label="Extension Codex environment">
+              <option value="">Select environment</option>
+            </select>
+            <input id="extension-upload-url" aria-label="Manifest upload URL" value="http://127.0.0.1:8788/demo/revision-manifests" />
+          </div>
+          <div class="toolbar extension-watchbar">
+            <button id="extension-watch-status" type="button">Watcher</button>
+          </div>
+        </article>
+
         <article class="panel parser-panel">
           <div class="panel-heading">
             <h2>Fixture Parser</h2>
@@ -123,6 +145,11 @@ export function createDemoUi(root: HTMLElement, wasm: WasmApi): void {
   const bridgeUrl = mustFind<HTMLInputElement>(root, "#bridge-url");
   const bridgeEnvSelect = mustFind<HTMLSelectElement>(root, "#bridge-env-select");
   const bridgePrompt = mustFind<HTMLTextAreaElement>(root, "#bridge-prompt");
+  const extensionIdInput = mustFind<HTMLInputElement>(root, "#extension-id");
+  const extensionEnvSelect = mustFind<HTMLSelectElement>(root, "#extension-env-select");
+  const extensionUploadUrl = mustFind<HTMLInputElement>(root, "#extension-upload-url");
+  let activeExtensionWatchId: string | null = null;
+  let extensionWatchTimer: number | null = null;
 
   for (const fixture of fixtures) {
     const option = document.createElement("option");
@@ -246,6 +273,149 @@ export function createDemoUi(root: HTMLElement, wasm: WasmApi): void {
     }
   }
 
+  async function pingExtension(): Promise<void> {
+    try {
+      const response = await extensionRpc({ type: "PING" });
+      output.textContent = JSON.stringify(response, null, 2);
+      setStatus("Extension");
+    } catch (error) {
+      setError(error);
+    }
+  }
+
+  async function extensionAuthStatus(): Promise<void> {
+    try {
+      const response = await extensionRpc({ type: "AUTH_STATUS" });
+      output.textContent = JSON.stringify(response, null, 2);
+      setStatus("Auth");
+    } catch (error) {
+      setError(error);
+    }
+  }
+
+  async function loadExtensionEnvironments(): Promise<void> {
+    try {
+      const envs = await extensionRpc({ type: "ENVIRONMENTS_LIST" }, 90000);
+      if (!Array.isArray(envs)) {
+        throw new Error("Extension returned a non-array environment payload");
+      }
+      extensionEnvSelect.replaceChildren(option("", "Select environment"));
+      for (const env of envs) {
+        if (!env || typeof env.id !== "string") continue;
+        const label = typeof env.label === "string" && env.label ? `${env.label} (${env.id})` : env.id;
+        extensionEnvSelect.append(option(env.id, label));
+      }
+      output.textContent = JSON.stringify(
+        envs.map((env) => ({
+          id: env?.id,
+          label: env?.label ?? null,
+          is_pinned: env?.is_pinned ?? null,
+          task_count: env?.task_count ?? null
+        })),
+        null,
+        2
+      );
+      setStatus("Ext Envs");
+    } catch (error) {
+      setError(error);
+    }
+  }
+
+  async function createExtensionDemoTask(): Promise<void> {
+    try {
+      const environmentId = extensionEnvSelect.value;
+      if (!environmentId) throw new Error("Select an extension environment first");
+      const created = (await extensionRpc({
+        type: "REVISION_DEMO_TASK_CREATE",
+        environmentId,
+        branch: mustFind<HTMLInputElement>(root, "#git-ref").value
+      }, 120000)) as { taskId: string; jobId: string; manifestPath: string };
+      const watch = (await extensionRpc({
+        type: "TASK_WATCH_START",
+        taskId: created.taskId,
+        jobId: created.jobId,
+        manifestPath: created.manifestPath,
+        upload: {
+          enabled: true,
+          targetUrl: extensionUploadUrl.value
+        }
+      })) as { watchId: string };
+      activeExtensionWatchId = watch.watchId;
+      output.textContent = JSON.stringify(
+        {
+          created,
+          watch,
+          taskUrl: `https://chatgpt.com/codex/tasks/${created.taskId}`
+        },
+        null,
+        2
+      );
+      setStatus("Watching");
+      startExtensionWatchPolling();
+    } catch (error) {
+      setError(error);
+    }
+  }
+
+  async function refreshExtensionWatchStatus(): Promise<void> {
+    try {
+      const response = activeExtensionWatchId
+        ? await extensionRpc({ type: "TASK_WATCH_STATUS", watchId: activeExtensionWatchId }, 90000)
+        : await extensionRpc({ type: "TASK_WATCH_LIST" }, 90000);
+      output.textContent = JSON.stringify(response, null, 2);
+      const status = Array.isArray(response) ? response[0]?.status : (response as { status?: string })?.status;
+      setStatus(status ? `Watch ${status}` : "Watcher");
+      if (status && ["completed", "failed", "uploaded", "upload_failed", "cancelled"].includes(status)) {
+        stopExtensionWatchPolling();
+      }
+    } catch (error) {
+      setError(error);
+      stopExtensionWatchPolling();
+    }
+  }
+
+  function startExtensionWatchPolling(): void {
+    stopExtensionWatchPolling();
+    extensionWatchTimer = window.setInterval(() => {
+      void refreshExtensionWatchStatus();
+    }, 5000);
+  }
+
+  function stopExtensionWatchPolling(): void {
+    if (extensionWatchTimer != null) {
+      window.clearInterval(extensionWatchTimer);
+      extensionWatchTimer = null;
+    }
+  }
+
+  function extensionRpc(message: Record<string, unknown>, timeoutMs = 60000): Promise<unknown> {
+    const extensionId = extensionIdInput.value.trim();
+    if (!extensionId) {
+      throw new Error("Extension id is required");
+    }
+    localStorage.setItem("codexCloudBridgeExtensionId", extensionId);
+    const runtime = (globalThis as unknown as { chrome?: { runtime?: ExtensionRuntime } }).chrome?.runtime;
+    if (!runtime?.sendMessage) {
+      throw new Error("chrome.runtime.sendMessage is not available on this page");
+    }
+    return new Promise((resolve, reject) => {
+      const timer = window.setTimeout(() => reject(new Error("Extension request timed out")), timeoutMs);
+      runtime.sendMessage(extensionId, message, (response) => {
+        window.clearTimeout(timer);
+        const runtimeError = runtime.lastError?.message;
+        if (runtimeError) {
+          reject(new Error(runtimeError));
+          return;
+        }
+        if (!response?.ok) {
+          reject(new Error(response?.error?.message ?? "Extension request failed"));
+          return;
+        }
+        resolve(response.data);
+      });
+    });
+  }
+
   async function bridgeFetch(route: string, init?: RequestInit): Promise<unknown> {
     const response = await fetch(`${bridgeUrl.value.replace(/\/+$/, "")}${route}`, init);
     const text = await response.text();
@@ -310,9 +480,20 @@ export function createDemoUi(root: HTMLElement, wasm: WasmApi): void {
   mustFind(root, "#bridge-status").addEventListener("click", () => void checkBridge());
   mustFind(root, "#bridge-envs").addEventListener("click", () => void loadBridgeEnvironments());
   mustFind(root, "#bridge-create").addEventListener("click", () => void delegateTestTask());
+  mustFind(root, "#extension-ping").addEventListener("click", () => void pingExtension());
+  mustFind(root, "#extension-auth").addEventListener("click", () => void extensionAuthStatus());
+  mustFind(root, "#extension-envs").addEventListener("click", () => void loadExtensionEnvironments());
+  mustFind(root, "#extension-demo").addEventListener("click", () => void createExtensionDemoTask());
+  mustFind(root, "#extension-watch-status").addEventListener("click", () => void refreshExtensionWatchStatus());
 
+  extensionIdInput.value = localStorage.getItem("codexCloudBridgeExtensionId") ?? "";
   renderPaths();
   loadFixture();
+}
+
+interface ExtensionRuntime {
+  lastError?: { message?: string };
+  sendMessage(extensionId: string, message: unknown, callback: (response: { ok?: boolean; data?: unknown; error?: { message?: string } }) => void): void;
 }
 
 function option(value: string, label: string): HTMLOptionElement {

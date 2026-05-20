@@ -25,6 +25,12 @@ browser-direct-spike-live:
 extension-spike:
     cd web-demo && npm run spike:extension
 
+extension-demo-upload-spike:
+    cd web-demo && npm run spike:extension:demo-revision-upload
+
+extension-tests:
+    cd web-demo && npm run test:extension
+
 probe-upstream:
     upstream-probe/scripts/try_backend_client_wasm.sh
     upstream-probe/scripts/try_chatgpt_client_wasm.sh

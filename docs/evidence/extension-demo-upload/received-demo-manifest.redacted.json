@@ -1,0 +1,19 @@
+{
+  "job_id": "job_20260520044347_45eb9243",
+  "task_id": "task_e_6a0d3c04681c832cb019660559a5dc2f",
+  "manifest_path": "jobs/job_20260520044347_45eb9243/manifest.final.json",
+  "uploaded_at": "2026-05-20T04:44:42.373Z",
+  "manifest": {
+    "job_id": "job_20260520044347_45eb9243",
+    "workflow": "demo-revision-manifest",
+    "chapter_label": "demo-chapter",
+    "revision_items": [
+      {
+        "id": "demo-001",
+        "kind": "line_edit",
+        "anchor": "The wind shook the shutters.",
+        "note": "Sample manifest item generated for transport validation."
+      }
+    ]
+  }
+}
